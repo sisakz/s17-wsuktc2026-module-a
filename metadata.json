@@ -2,7 +2,7 @@
   "name": "WSUKTC2026 S17 - Module A",
   "displayName": "SkyDrop Marketing Website",
   "description": "Build a three-page responsive marketing website for SkyDrop drone delivery. Implement the provided Home page mockup, interpret the About page wireframe using the brand identity, and design the Contact page with a validated form. Use HTML, CSS, and vanilla JavaScript with optional Tailwind or Bootstrap; meet accessibility, WAVE contrast, and responsive breakpoint requirements.",
-  "url": "",
+  "url": "https://github.com/marketable-it-skills/s17-wsuktc2026-module-a",
   "skillDomainIds": [
     1
   ],
