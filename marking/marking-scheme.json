@@ -1,1 +1,549 @@
-{}
+{
+  "totalMark": 17,
+  "wsosSections": {
+    "1": "Work organization and self-management",
+    "2": "Communication and interpersonal skills",
+    "3": "Design Implementation",
+    "4": "Front-End Development",
+    "5": "Back-End Development"
+  },
+  "subCriterions": [
+    {
+      "name": "General",
+      "aspects": [
+        {
+          "type": "measurement",
+          "description": "Project files are organised with clear separation of concerns (markup, styles, scripts, assets)",
+          "maxMark": 0.25,
+          "wsosSection": 1,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "All 3 pages include the provided favicon",
+          "maxMark": 0.25,
+          "wsosSection": 1,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "Copyright year in footer is set dynamically with JavaScript",
+          "maxMark": 0.25,
+          "wsosSection": 4,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "judgement",
+          "description": "Code quality — clean, well-structured, consistent naming and indentation",
+          "maxMark": 0.5,
+          "wsosSection": 1,
+          "judgementScoreDescription": [
+            "Code is messy, inconsistent indentation, no structure",
+            "Some structure but inconsistent naming or formatting",
+            "Well-structured, consistent naming, minor issues",
+            "Excellent — clean, readable, well-organised code throughout"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Accessibility and Standards",
+      "aspects": [
+        {
+          "type": "measurement",
+          "description": "Valid HTML5 (no errors in W3C validator) - ignore warnings",
+          "maxMark": 0.25,
+          "wsosSection": 2,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "Valid CSS3 (no errors in W3C validator) - ignore warnings",
+          "maxMark": 0.25,
+          "wsosSection": 2,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "Border radius follows the 4px sharp-corner design token, except intentional circles/icons",
+          "maxMark": 0.25,
+          "wsosSection": 3,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "Sufficient colour contrast — no WAVE contrast errors on any page",
+          "maxMark": 0.25,
+          "wsosSection": 2,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "Aria labels present on interactive elements (navigation, buttons, links)",
+          "maxMark": 0.25,
+          "wsosSection": 2,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "Active page in navigation is visually indicated and not a link",
+          "maxMark": 0.25,
+          "wsosSection": 3,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Home Page",
+      "aspects": [
+        {
+          "type": "measurement",
+          "description": "Sticky header — fixed on scroll, white background, logo left, nav right",
+          "maxMark": 0.5,
+          "wsosSection": 3,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "Hero — video background plays and loops",
+          "maxMark": 0.5,
+          "wsosSection": 3,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "Hero — dark overlay over video with sufficient contrast for white text",
+          "maxMark": 0.25,
+          "wsosSection": 3,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "Hero — rotating text animation cycles through 3 words with vertical slide",
+          "maxMark": 0.25,
+          "wsosSection": 4,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "Hero — two buttons side by side (primary filled + outline)",
+          "maxMark": 0.25,
+          "wsosSection": 3,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "All buttons use left-to-right fill sweep animation on hover",
+          "maxMark": 0.25,
+          "wsosSection": 3,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "Features — 6 cards in 3-column grid",
+          "maxMark": 0.25,
+          "wsosSection": 3,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "Features — cards have gradient rounded-square icons",
+          "maxMark": 0.25,
+          "wsosSection": 3,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "Features — card hover: lift, shadow, accent bottom border, icon scale",
+          "maxMark": 0.25,
+          "wsosSection": 3,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "Stats — parallax background image with dark overlay",
+          "maxMark": 0.25,
+          "wsosSection": 3,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "Stats — 4 counters animate from 0 to target on scroll",
+          "maxMark": 0.25,
+          "wsosSection": 4,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "Stats — numbers have gradient text fill (white to accent)",
+          "maxMark": 0.25,
+          "wsosSection": 3,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "Stats — glass-effect cards with semi-transparent background",
+          "maxMark": 0.25,
+          "wsosSection": 3,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "How It Works — 4 step cards with gradient top border",
+          "maxMark": 0.25,
+          "wsosSection": 3,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "How It Works — numbered circles with gradient and shadow",
+          "maxMark": 0.25,
+          "wsosSection": 3,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "How It Works — cards lift on hover",
+          "maxMark": 0.25,
+          "wsosSection": 3,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "CTA — gradient background with decorative translucent circles",
+          "maxMark": 0.25,
+          "wsosSection": 3,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "CTA — frosted-glass icon badge above heading",
+          "maxMark": 0.25,
+          "wsosSection": 3,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "Footer — light logo, description, 4 social icons, 3 link columns",
+          "maxMark": 0.25,
+          "wsosSection": 3,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "Footer — social icons use platform brand colours on hover (X, LinkedIn, Instagram, Facebook)",
+          "maxMark": 0.25,
+          "wsosSection": 3,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "judgement",
+          "description": "Overall visual accuracy to the provided mockup",
+          "maxMark": 1.2,
+          "wsosSection": 3,
+          "judgementScoreDescription": [
+            "Major sections missing or unrecognisable from mockup",
+            "Layout roughly matches but significant spacing, colour, or styling differences",
+            "Good match with minor inconsistencies in spacing or details",
+            "Near-identical to mockup — colours, spacing, typography, and effects all match"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "About Page",
+      "aspects": [
+        {
+          "type": "measurement",
+          "description": "Page hero — gradient background with decorative circles",
+          "maxMark": 0.25,
+          "wsosSection": 3,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "Page hero — icon badge and breadcrumb navigation",
+          "maxMark": 0.25,
+          "wsosSection": 3,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "Mission section — two-column layout (image left, text right)",
+          "maxMark": 0.25,
+          "wsosSection": 3,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "Mission section — floating stat overlay card on image",
+          "maxMark": 0.25,
+          "wsosSection": 3,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "Mission section — tag label above heading, accent underline on heading",
+          "maxMark": 0.25,
+          "wsosSection": 3,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "Values section — parallax background with dark overlay",
+          "maxMark": 0.25,
+          "wsosSection": 3,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "Values section — 3 value cards with icons",
+          "maxMark": 0.25,
+          "wsosSection": 3,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "Team section — 3 member cards with photos, names, titles",
+          "maxMark": 0.25,
+          "wsosSection": 3,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "CTA section present and styled consistently with home page",
+          "maxMark": 0.25,
+          "wsosSection": 3,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "judgement",
+          "description": "Design consistency and creative interpretation of wireframe",
+          "maxMark": 0.5,
+          "wsosSection": 3,
+          "judgementScoreDescription": [
+            "No visual relationship to the home page or brand",
+            "Some brand colours used but layout or styling inconsistent",
+            "Consistent with home page, minor creative gaps",
+            "Strong creative interpretation — feels like the same designer built both pages"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Contact Page",
+      "aspects": [
+        {
+          "type": "measurement",
+          "description": "Contact page design is visually consistent with Home/About brand system",
+          "maxMark": 0.25,
+          "wsosSection": 3,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "Contact details displayed (address, email, phone, hours)",
+          "maxMark": 0.25,
+          "wsosSection": 3,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "Contact form with all required fields (first_name, last_name, email, phone, subject dropdown with the six options listed in the brief, message)",
+          "maxMark": 0.25,
+          "wsosSection": 4,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "Form validates required fields with visual error feedback",
+          "maxMark": 0.25,
+          "wsosSection": 4,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "Form validates email format",
+          "maxMark": 0.25,
+          "wsosSection": 4,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "Form success state on submission",
+          "maxMark": 0.25,
+          "wsosSection": 4,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "Map with location present",
+          "maxMark": 0.25,
+          "wsosSection": 3,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "Social media links present",
+          "maxMark": 0.25,
+          "wsosSection": 3,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "CTA section and footer present",
+          "maxMark": 0.25,
+          "wsosSection": 3,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "judgement",
+          "description": "Overall design quality — layout, spacing, visual consistency with other pages",
+          "maxMark": 0.5,
+          "wsosSection": 3,
+          "judgementScoreDescription": [
+            "Barely functional, no design effort",
+            "Basic layout but visually disconnected from other pages",
+            "Good design with consistent brand feel, minor issues",
+            "Excellent — professional, cohesive, creative layout"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Responsive Design",
+      "aspects": [
+        {
+          "type": "measurement",
+          "description": "Mobile hamburger navigation menu functional",
+          "maxMark": 0.25,
+          "wsosSection": 4,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "Home page responsive at 1024px, 768px, and 480px — deduct 0.2 for each breakpoint issue",
+          "maxMark": 0.6,
+          "wsosSection": 3,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "About page responsive at 1024px, 768px, and 480px — deduct 0.2 for each breakpoint issue",
+          "maxMark": 0.6,
+          "wsosSection": 3,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        },
+        {
+          "type": "measurement",
+          "description": "Contact page responsive at 1024px, 768px, and 480px — deduct 0.2 for each breakpoint issue",
+          "maxMark": 0.6,
+          "wsosSection": 3,
+          "calculation": {
+            "type": "pass-or-fail"
+          }
+        }
+      ]
+    }
+  ]
+}
